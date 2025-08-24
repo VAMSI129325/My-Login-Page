@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background"
+    android:padding="110dp">
+
+    <TextView
+        android:id="@+id/etFirstName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FirstName: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+
+    <TextView
+        android:id="@+id/etLastName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LastName: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+
+    <TextView
+        android:id="@+id/rgGender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gender: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+    <TextView
+        android:id="@+id/Country"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Country: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+
+    <TextView
+        android:id="@+id/etEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+
+    <TextView
+        android:id="@+id/etmobile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="IRCTC Username: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+    <TextView
+        android:id="@+id/etAadhaarNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aadharnumber: "
+        android:textSize="25dp"
+        tools:ignore="HardcodedText,SpUsage" />
+
+
+
+</LinearLayout>
